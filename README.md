@@ -1,1 +1,1 @@
-# generativeDesign
+# generative design
